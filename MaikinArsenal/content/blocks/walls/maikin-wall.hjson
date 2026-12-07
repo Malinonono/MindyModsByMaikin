@@ -1,0 +1,13 @@
+type: Wall
+name: maikin-wall
+description: Усиленная стена Майкина из пластания и титана.
+size: 1
+health: 1500
+requirements: [
+  titanium/12
+  plastanium/6
+]
+
+research: {
+  parent: plastanium-wall
+}

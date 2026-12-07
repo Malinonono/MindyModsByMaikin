@@ -1,0 +1,7 @@
+name: MaikinArsenal
+displayName: Maikin Arsenal
+author: Malinonono (Maikin)
+description: Новые пушки, юниты, стены, конвееры, генераторы энергии, фабрики и многое другое. Совместимо с Mindustry 7.0 (build 146+), проверено на 160.8.
+version: "1.0.0"
+minGameVersion: 146
+hidden: false

@@ -1,0 +1,13 @@
+type: Wall
+name: maikin-wall-large
+description: Большая усиленная стена Майкина. Очень прочная.
+size: 2
+health: 6000
+requirements: [
+  titanium/48
+  plastanium/24
+]
+
+research: {
+  parent: maikin-wall
+}

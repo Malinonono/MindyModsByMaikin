@@ -1,0 +1,32 @@
+type: PowerTurret
+name: maikin-laser
+description: Лазерная башня Майкина. Стреляет энергетическими болтами, работает только от энергии.
+size: 2
+health: 780
+requirements: [
+  copper/70
+  lead/50
+  silicon/40
+]
+targetAir: true
+targetGround: true
+rotateSpeed: 4
+reload: 28
+range: 230
+recoil: 2
+shootSound: laser
+consumes: {
+  power: 2.2
+}
+shootType: {
+  type: LaserBoltBulletType
+  speed: 6.5
+  damage: 42
+  lifetime: 38
+  hitEffect: hitLancer
+  despawnEffect: hitLancer
+}
+
+research: {
+  parent: lancer
+}

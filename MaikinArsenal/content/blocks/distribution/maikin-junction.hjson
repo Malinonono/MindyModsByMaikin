@@ -1,0 +1,14 @@
+type: Junction
+name: maikin-junction
+description: Переход Майкина для двух пересекающихся линий конвееров.
+size: 1
+health: 60
+speed: 3
+requirements: [
+  titanium/2
+  copper/2
+]
+
+research: {
+  parent: junction
+}

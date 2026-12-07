@@ -1,0 +1,16 @@
+type: PowerNode
+name: maikin-node
+description: Мощный энергоузел Майкина. Большой радиус передачи энергии.
+size: 1
+health: 110
+maxNodes: 12
+laserRange: 13
+requirements: [
+  copper/10
+  titanium/6
+  silicon/6
+]
+
+research: {
+  parent: power-node
+}

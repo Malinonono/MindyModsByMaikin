@@ -1,0 +1,16 @@
+type: Drill
+name: maikin-drill
+description: Продвинутая буровая установка Майкина. Быстро добывает руды до 4 уровня.
+size: 2
+health: 420
+tier: 4
+drillTime: 380
+requirements: [
+  copper/45
+  graphite/25
+  titanium/20
+]
+
+research: {
+  parent: pneumatic-drill
+}

@@ -1,0 +1,9 @@
+name: maikin-ingot
+color: f2b34a
+cost: 1.4
+healthScaling: 0.6
+hardness: 3
+
+research: {
+  parent: maikin-smelter
+}

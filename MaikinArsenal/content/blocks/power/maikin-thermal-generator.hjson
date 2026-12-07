@@ -1,0 +1,17 @@
+type: ThermalGenerator
+name: maikin-thermal-generator
+description: Тепловой генератор Майкина. Ставится на горячие тайлы (вода, лава) и даёт много энергии.
+size: 1
+health: 140
+powerProduction: 2.2
+attribute: water
+generateEffect: steam
+requirements: [
+  copper/35
+  lead/30
+  graphite/15
+]
+
+research: {
+  parent: thermal-generator
+}

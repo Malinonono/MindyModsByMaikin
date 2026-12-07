@@ -1,0 +1,24 @@
+type: GenericCrafter
+name: maikin-forge
+description: Кузница Майкина. Сплавляет маикинские слитки с титаном в пластаний.
+size: 2
+health: 380
+craftTime: 100
+craftEffect: smeltsmoke
+outputItem: plastanium/1
+requirements: [
+  copper/80
+  lead/50
+  titanium/30
+]
+consumes: {
+  power: 1.2
+  items: [
+    maikin-ingot/2
+    titanium/2
+  ]
+}
+
+research: {
+  parent: plastanium-compressor
+}

@@ -1,0 +1,49 @@
+type: ItemTurret
+name: maikin-railgun
+description: Тяжёлая рельсовая пушка Майкина. Пробивает несколько целей одним выстрелом.
+size: 2
+health: 900
+requirements: [
+  copper/90
+  graphite/60
+  titanium/40
+]
+targetAir: true
+targetGround: true
+inaccuracy: 2
+rotateSpeed: 2.2
+reload: 75
+range: 260
+recoil: 4
+shake: 2
+shootSound: shootBig
+ammoTypes: {
+  thorium: {
+    type: RailBulletType
+    damage: 85
+    length: 280
+    hitSize: 8
+    pierce: true
+    pierceCap: 3
+    hitEffect: hitBulletBig
+    shootEffect: shootBig
+    smokeEffect: shootBigSmoke
+    ammoMultiplier: 1
+  }
+  maikin-ingot: {
+    type: RailBulletType
+    damage: 120
+    length: 300
+    hitSize: 10
+    pierce: true
+    pierceCap: 4
+    hitEffect: hitBulletBig
+    shootEffect: shootBig
+    smokeEffect: shootBigSmoke
+    ammoMultiplier: 1
+  }
+}
+
+research: {
+  parent: maikin-chaingun
+}

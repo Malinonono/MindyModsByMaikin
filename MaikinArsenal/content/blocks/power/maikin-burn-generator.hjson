@@ -1,0 +1,19 @@
+type: ConsumeGenerator
+name: maikin-burn-generator
+description: Топливный генератор Майкина. Сжигает предметы и выдаёт энергию.
+size: 1
+health: 120
+powerProduction: 1.6
+itemDuration: 120
+generateEffect: fuelburn
+requirements: [
+  copper/30
+  lead/25
+]
+consumes: {
+  item: coal
+}
+
+research: {
+  parent: combustion-generator
+}

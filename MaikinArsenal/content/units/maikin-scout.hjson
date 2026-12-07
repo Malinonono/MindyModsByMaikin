@@ -1,0 +1,46 @@
+type: legs
+name: maikin-scout
+description: Быстрый разведчик Майкина. Дешёвый и проворный стрелок.
+health: 230
+armor: 2
+speed: 1.1
+accel: 0.55
+drag: 0.4
+hitSize: 9
+flying: false
+legLength: 13
+legSpeed: 0.25
+requirements: {
+  block: maikin-factory
+  time: 550
+  requirements: [
+    copper/15
+    lead/10
+  ]
+}
+weapons: [
+  {
+    name: maikin-scout-weapon
+    x: 4
+    y: 2
+    mirror: true
+    top: false
+    reload: 24
+    inaccuracy: 3
+    recoil: 1
+    shootSound: shoot
+    bullet: {
+      type: BasicBulletType
+      speed: 4.2
+      damage: 13
+      width: 6
+      height: 10
+      shootEffect: shootSmall
+      smokeEffect: shootSmallSmoke
+    }
+  }
+]
+
+research: {
+  parent: maikin-factory
+}

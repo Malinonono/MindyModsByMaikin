@@ -1,0 +1,43 @@
+type: ItemTurret
+name: maikin-chaingun
+description: Скорострельный пулемёт Майкина. Эффективен против воздушных и наземных целей.
+size: 1
+health: 340
+requirements: [
+  copper/35
+  graphite/20
+]
+targetAir: true
+targetGround: true
+inaccuracy: 4
+rotateSpeed: 6
+reload: 18
+range: 170
+recoil: 1
+shootSound: shoot
+ammoTypes: {
+  graphite: {
+    type: BasicBulletType
+    speed: 4.6
+    damage: 16
+    width: 6
+    height: 10
+    shootEffect: shootSmall
+    smokeEffect: shootSmallSmoke
+    ammoMultiplier: 2
+  }
+  titanium: {
+    type: BasicBulletType
+    speed: 5.4
+    damage: 22
+    width: 7
+    height: 11
+    shootEffect: shootSmall
+    smokeEffect: shootSmallSmoke
+    ammoMultiplier: 2
+  }
+}
+
+research: {
+  parent: duo
+}

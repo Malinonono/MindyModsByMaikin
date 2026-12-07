@@ -1,0 +1,14 @@
+type: ArmoredConveyor
+name: maikin-conveyor
+description: Бронированный конвеер Майкина. Быстрый, обычные юниты не могут толкать по нему предметы.
+size: 1
+health: 80
+speed: 0.16
+requirements: [
+  titanium/1
+  silicon/1
+]
+
+research: {
+  parent: titanium-conveyor
+}

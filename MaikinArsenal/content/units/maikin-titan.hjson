@@ -1,0 +1,73 @@
+type: legs
+name: maikin-titan
+description: Тяжёлый шагоход Майкина. Мощные пушки и толстая броня.
+health: 1400
+armor: 8
+speed: 0.6
+accel: 0.4
+drag: 0.5
+hitSize: 15
+flying: false
+legLength: 20
+legSpeed: 0.18
+requirements: {
+  block: maikin-factory
+  time: 1100
+  requirements: [
+    maikin-ingot/10
+    titanium/12
+    graphite/8
+  ]
+}
+weapons: [
+  {
+    name: maikin-titan-weapon
+    x: 6
+    y: 3
+    mirror: true
+    top: false
+    reload: 55
+    inaccuracy: 2
+    recoil: 3
+    shake: 1
+    shootSound: shootBig
+    bullet: {
+      type: BasicBulletType
+      speed: 5
+      damage: 48
+      width: 10
+      height: 16
+      hitEffect: hitBulletBig
+      shootEffect: shootBig
+      smokeEffect: shootBigSmoke
+    }
+  }
+  {
+    name: maikin-titan-missile
+    x: 0
+    y: -4
+    mirror: false
+    top: false
+    reload: 90
+    inaccuracy: 6
+    recoil: 1
+    shootSound: missile
+    bullet: {
+      type: MissileBulletType
+      speed: 2.6
+      damage: 40
+      splashDamage: 22
+      splashDamageRadius: 16
+      width: 7
+      height: 12
+      frontColor: eab655
+      backColor: 8f7442
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
+    }
+  }
+]
+
+research: {
+  parent: maikin-scout
+}

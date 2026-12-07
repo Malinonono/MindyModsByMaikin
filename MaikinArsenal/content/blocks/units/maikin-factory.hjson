@@ -1,0 +1,15 @@
+type: UnitFactory
+name: maikin-factory
+description: Фабрика юнитов Майкина. Производит наземные боевые юниты.
+size: 3
+health: 620
+requirements: [
+  copper/95
+  lead/60
+  silicon/45
+]
+
+
+research: {
+  parent: ground-factory
+}
